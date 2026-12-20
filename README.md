@@ -1,5 +1,14 @@
 # Desafio-Pipeline-CI-CD-Completo-com-GitHub-Actions
 
+[![CI](https://github.com/KoekchuchPytang/Desafio-Pipeline-CI-CD-Completo-com-GitHub-Actions/actions/workflows/ci.yml/badge.svg?event=pull_request)](https://github.com/KoekchuchPytang/Desafio-Pipeline-CI-CD-Completo-com-GitHub-Actions/actions/workflows/ci.yml)
+[![CD](https://github.com/KoekchuchPytang/Desafio-Pipeline-CI-CD-Completo-com-GitHub-Actions/actions/workflows/cd.yml/badge.svg)](https://github.com/KoekchuchPytang/Desafio-Pipeline-CI-CD-Completo-com-GitHub-Actions/actions/workflows/cd.yml)
+![Python](https://img.shields.io/badge/python-3.12-blue?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+![Semgrep](https://img.shields.io/badge/SAST-Semgrep-3DDC97)
+![Pytest](https://img.shields.io/badge/tests-pytest-0A9EDC?logo=pytest&logoColor=white)
+
 API simples em FastAPI com uma pipeline de CI/CD completa feita no GitHub Actions, seguindo GitFlow. Esse projeto foi feito como desafio do meu estágio em CloudOps, com o objetivo de simular o fluxo de trabalho de uma equipe de DevOps: testes automatizados, análise de segurança estática, build e publicação de imagem Docker.
 
 ## O que a API faz
